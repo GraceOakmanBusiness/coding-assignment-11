@@ -1,0 +1,1 @@
+This repository contains my work for Module 11, which focuses on creating data visualizations using matplotlib. The file included is module11-assignment.py, and I practiced building charts and analyzing trends visually.
